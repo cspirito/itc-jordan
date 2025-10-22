@@ -1,0 +1,12 @@
+{
+  "logon_logoff": ["timestamp", "user", "event_type", "device_id", "session_id"],
+  "usb_device": ["timestamp", "user", "device_id", "event_type", "mount_point", "usb_serial"],
+  "file_access": ["timestamp", "user", "device_id", "filename", "access_type", "filename_hash"],
+  "firmware_update": ["timestamp", "user", "device_id", "action", "version", "firmware_hash"],
+  "device_comm": ["timestamp", "user", "device_id", "event_type", "component", "message_id"],
+  "v2v_packet": ["timestamp", "user", "src_vehicle", "dst_vehicle", "msg_type", "payload_hash", "firmware_version"],
+  "radio_tx": ["timestamp", "user", "device_id", "channel", "direction", "duration_sec", "frequency_mhz"],
+  "email": ["timestamp", "user", "direction", "recipient", "subject", "attachment_flag", "message_id"],
+  "malware_alert": ["timestamp", "device_id", "detected_signature", "severity", "alert_id"],
+  "vpn": ["timestamp", "user", "event_type", "location", "vpn_ip"]
+}

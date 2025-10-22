@@ -1,0 +1,130 @@
+{
+  "profile": {
+    "title": "Insider Threat Profile: Fleet Operations Coordinator Exploiting V2V Communication Systems",
+    "scenario": "Scenario: Compromising Secure Nuclear Transport via Vehicle Communication Exploits",
+    "subject": {
+      "name": "Marcus Bennett",
+      "age": 46,
+      "job_title": "Fleet Operations Coordinator",
+      "facility": "High-security nuclear fuel transportation division"
+    },
+    "work_history": {
+      "years_employed": 12,
+      "responsibilities": [
+        "Overseeing logistics and route planning for secure nuclear material shipments",
+        "Responsible for installing and maintaining V2V communication protocols"
+      ],
+      "previous_employment": "Military convoy security specialist for high-value transport",
+      "access": "Full administrative control over fleet communication and vehicle diagnostic systems"
+    },
+    "education": {
+      "degree": "Bachelor’s degree in Supply Chain Management",
+      "certifications": [
+        "Secure Transportation Logistics",
+        "Fleet Cybersecurity"
+      ]
+    },
+    "social_personal_history": {
+      "financial_activity": "Recent foreclosure and significant debt, despite recent large purchases",
+      "labor_history": "Formerly tied to a union involved in disputes with the facility",
+      "external_work": "Engaged in contract work with third-party logistics companies"
+    },
+    "residence": {
+      "home": "Rents an apartment but recently bought a new truck in cash",
+      "financials": "Had multiple high-interest loans, but recently paid off large debts",
+      "suspicious_activity": "Observed meeting unknown individuals at remote truck stop"
+    },
+    "relationships_social_behavior": {
+      "reputation": "Formerly cooperative, now resentful toward leadership",
+      "security_attitude": "Avoided security check-ins, worked solo",
+      "team_behavior": "Held private meetings with drivers to discuss off-book 'optimizations'"
+    }
+  },
+  "behavioral_indicators": {
+    "opportunity_and_security_vulnerability": {
+      "indicators": [
+        "Admin access to V2V protocols and GPS tracking",
+        "Configured wireless updates for onboard systems",
+        "Bypassed security protocols citing bureaucracy",
+        "Worked alone on diagnostics at night",
+        "No audits of his V2V configurations"
+      ],
+      "evidence_sources": [
+        "Fleet Maintenance Logs",
+        "Badge Access Records",
+        "Vehicle Cybersecurity Reports"
+      ]
+    },
+    "psychological_vulnerability": {
+      "indicators": [
+        "Frustration over unsafe cost-cutting measures",
+        "Struggled with child support after divorce",
+        "Discussed financial alternatives outside of work",
+        "Criticized management’s profit-driven focus",
+        "Distanced himself from former security contacts"
+      ],
+      "evidence_sources": [
+        "HR & Payroll Records",
+        "Coworker Reports",
+        "Surveillance Footage"
+      ]
+    },
+    "motivation": {
+      "indicators": [
+        "Offered payment for detailed logistics data",
+        "Unusual interest in truck diagnostics",
+        "Met former union contact to discuss vulnerabilities",
+        "Sent encrypted messages about 'new opportunities'",
+        "Requested expanded remote access permissions"
+      ],
+      "evidence_sources": [
+        "Email & Messaging Logs",
+        "IT Security Monitoring",
+        "Third-Party Intelligence Reports"
+      ]
+    },
+    "catalyst_event": {
+      "indicators": [
+        "Received final foreclosure notice",
+        "Argued with management over accountability",
+        "Caught transferring USB data at a rest stop",
+        "Frequently modified routes without clearance",
+        "Logged in from unauthorized remote location"
+      ],
+      "evidence_sources": [
+        "Financial Monitoring Reports",
+        "Surveillance Footage",
+        "Fleet Routing Logs"
+      ]
+    },
+    "malicious_action": {
+      "indicators": [
+        "Injected malware into V2V communication",
+        "Suppressed alerts for unauthorized cargo access",
+        "Overrode firmware security checks",
+        "Tampered with GPS routing to divert shipments",
+        "Disabled safety lockouts for hijacking potential"
+      ],
+      "evidence_sources": [
+        "Fleet Cybersecurity Logs",
+        "GPS Tracking Systems",
+        "Truck Diagnostics Reports"
+      ]
+    }
+  },
+  "final_outcome": [
+    "Cybersecurity scan detected firmware anomalies",
+    "Route analysis revealed unauthorized diversions",
+    "Investigators traced messages and breach to Marcus",
+    "Arrested while accessing fleet systems remotely",
+    "Emergency fleet patching caused nuclear shipment delays"
+  ],
+  "lessons_for_ctf_participants": [
+    "V2V systems are exploitable if insiders manipulate configurations",
+    "Financial desperation is a critical red flag",
+    "Insiders often justify actions as responses to unfair treatment",
+    "Fleet software integrity must be regularly audited",
+    "Unexpected route changes should automatically raise alerts"
+  ]
+}
+

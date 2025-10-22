@@ -1,0 +1,179 @@
+[
+  {
+    "stage": "Opportunity & Security Vulnerability",
+    "description": "Indicators reflecting access, authority, knowledge, weak controls, and a deficient security culture",
+    "categories": [
+      {
+        "name": "Access & Privilege Indicators",
+        "observable_ids": [
+          "obs.inadequate-compartmentalization",
+          "obs.unexplained-access-restricted",
+          "obs.unauthorized-access-attempt"
+        ]
+      },
+      {
+        "name": "Security Policy Violations",
+        "observable_ids": [
+          "obs.repeated-security-infractions",
+          "obs.insider-policy-violations",
+          "obs.unapproved-storage-of-sensitive-material"
+        ]
+      },
+      {
+        "name": "Workplace Conduct Indicating Exploitable Weaknesses",
+        "observable_ids": [
+          "obs.unusual-hours-on-premises",
+          "obs.avoids-accountability",
+          "obs.excessive-cyberloafing"
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "Psychological Vulnerability",
+    "description": "Character traits or mental states that make malicious action seem viable",
+    "categories": [
+      {
+        "name": "Cognitive & Emotional Instability",
+        "observable_ids": [
+          "obs.grandiosity",
+          "obs.increased-stress-dysfunction",
+          "obs.paranoia-about-coworkers",
+          "obs.poor-decision-making",
+          "obs.emotional-swings",
+          "obs.disoriented-behavior",
+          "obs.anxiety-or-depression"
+        ]
+      },
+      {
+        "name": "Behavioral Instability & Personality Changes",
+        "observable_ids": [
+          "obs.personality-change",
+          "obs.bizarre-behavior",
+          "obs.hostile-behavior",
+          "obs.extreme-resentment",
+          "obs.reckless-behavior"
+        ]
+      },
+      {
+        "name": "Manipulative or Coercive Behavior",
+        "observable_ids": [
+          "obs.deceptive-behavior",
+          "obs.coercive-or-manipulative",
+          "obs.exploitive-behavior",
+          "obs.two-faced-authority"
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "Motivation",
+    "description": "Initial impetus that propels adversarial behavior (e.g., ego, financial stress, ideological beliefs, coercion)",
+    "categories": [
+      {
+        "name": "Financial Motivations",
+        "observable_ids": [
+          "obs.financial-desperation",
+          "obs.unexplained-wealth",
+          "obs.reckless-spending",
+          "obs.wage-garnishments"
+        ]
+      },
+      {
+        "name": "Disgruntlement & Perceived Injustice",
+        "observable_ids": [
+          "obs.resentment-toward-leadership",
+          "obs.resentment-toward-organization",
+          "obs.criticizing-management",
+          "obs.denied-promotion",
+          "obs.terminated-or-resigned"
+        ]
+      },
+      {
+        "name": "Ideological or Divided Loyalty Motivations",
+        "observable_ids": [
+          "obs.advocacy-for-extremism",
+          "obs.sympathy-for-adversaries",
+          "obs.unreported-foreign-travel",
+          "obs.foreign-passport"
+        ]
+      },
+      {
+        "name": "Personal Vulnerabilities That Could Be Exploited (Coercion Risk)",
+        "observable_ids": [
+          "obs.legal-concerns",
+          "obs.substance-abuse",
+          "obs.patterned-absenteeism",
+          "obs.domestic-issues"
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "Catalyst Event",
+    "description": "Situational factors pushing an individual toward malicious action",
+    "categories": [
+      {
+        "name": "Significant Life Stressors",
+        "observable_ids": [
+          "obs.divorce-or-relationship-problems",
+          "obs.death-of-loved-one",
+          "obs.medical-diagnosis-or-injury",
+          "obs.change-in-housing-status",
+          "obs.legal-troubles-catalyst"
+        ]
+      },
+      {
+        "name": "Employment-Related Catalysts",
+        "observable_ids": [
+          "obs.sudden-demotion-or-reassignment",
+          "obs.conflict-leading-to-grievance",
+          "obs.negative-performance-review",
+          "obs.unexpected-financial-hardship"
+        ]
+      },
+      {
+        "name": "Workplace Conflicts & Social Isolation",
+        "observable_ids": [
+          "obs.interpersonal-disputes",
+          "obs.perceived-humiliation",
+          "obs.grudge-against-leadership"
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "Malicious Action",
+    "description": "The culmination of the pathway where the individual executes adversarial behavior",
+    "categories": [
+      {
+        "name": "Deliberate Sabotage & Espionage",
+        "observable_ids": [
+          "obs.unauthorized-access-with-intent",
+          "obs.ics-sabotage",
+          "obs.log-deletion-to-hide-activity",
+          "obs.external-data-communication",
+          "obs.unauthorized-media-access"
+        ]
+      },
+      {
+        "name": "Security Evasion & Deception",
+        "observable_ids": [
+          "obs.security-bypass-physical-digital",
+          "obs.encryption-or-anonymization-tools",
+          "obs.disable-surveillance",
+          "obs.unexplained-disappearance"
+        ]
+      },
+      {
+        "name": "Coercing or Manipulating Others to Facilitate the Attack",
+        "observable_ids": [
+          "obs.recruiting-coworkers-for-malicious-action",
+          "obs.influencing-leadership-for-access",
+          "obs.bribing-or-blackmailing-colleagues"
+        ]
+      }
+    ]
+  }
+]
+

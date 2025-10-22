@@ -1,0 +1,771 @@
+[
+  {
+    "id": "obs.unauthorized-access-attempt",
+    "text": "Attempts to obtain unauthorized access to restricted areas or material",
+    "sources": ["active_directory_logs", "remote_access_logs", "endpoint_monitoring"],
+    "digitally_detectable": true,
+    "tags": ["access-control-violation", "credential-misuse", "vpn-activity"],
+    "related_to": ["obs.unexplained-access-restricted"]
+  },
+  {
+    "id": "obs.unauthorized-access-with-intent",
+    "text": "Unauthorized access to sensitive systems with intent to exfiltrate data",
+    "sources": ["active_directory_logs", "workstation_logs", "remote_access_logs"],
+    "digitally_detectable": true,
+    "tags": ["insider-action", "vpn-activity", "escalation-path"],
+    "related_to": ["obs.unauthorized-access-attempt", "obs.external-data-communication"]
+  },
+  {
+    "id": "obs.repeated-security-infractions",
+    "text": "Repeated or varied security infractions such as tailgating or leaving secured doors open",
+    "sources": ["surveillance_footage", "badge_logs", "facility_security_reports"],
+    "digitally_detectable": true,
+    "tags": ["physical-access", "security-culture", "tailgating"],
+    "related_to": ["obs.security-bypass-physical-digital"]
+  },
+  {
+    "id": "obs.disable-surveillance",
+    "text": "Attempts to disable security cameras or monitoring tools",
+    "sources": ["endpoint_monitoring", "SIEM", "workstation_logs"],
+    "digitally_detectable": true,
+    "tags": ["surveillance-evasion", "log-manipulation", "system-tampering"],
+    "related_to": ["obs.log-deletion-to-hide-activity"]
+  },
+  {
+    "id": "obs.log-deletion-to-hide-activity",
+    "text": "Deleting or modifying logs to cover tracks",
+    "sources": ["SIEM", "endpoint_monitoring", "workstation_logs"],
+    "digitally_detectable": true,
+    "tags": ["footprint-hiding", "log-manipulation", "evasion"],
+    "related_to": ["obs.disable-surveillance"]
+  },
+  {
+    "id": "obs.encryption-or-anonymization-tools",
+    "text": "Use of encryption or anonymization tools to hide digital footprints",
+    "sources": ["endpoint_monitoring", "workstation_logs", "network_gateway_logs"],
+    "digitally_detectable": true,
+    "tags": ["evasion", "vpn-anonymity", "behavioral-camouflage"],
+    "related_to": ["obs.log-deletion-to-hide-activity"]
+  },
+  {
+    "id": "obs.unapproved-storage-of-sensitive-material",
+    "text": "Unauthorized work on or storage of sensitive information outside approved areas",
+    "sources": ["file_access_logs", "drm_logs", "data_transfer_logs"],
+    "digitally_detectable": true,
+    "tags": ["data-access", "policy-violation", "storage-anomaly"],
+    "related_to": []
+  },
+  {
+    "id": "obs.external-data-communication",
+    "text": "Communicating sensitive information to external entities",
+    "sources": ["data_transfer_logs", "drm_logs", "email_logs"],
+    "digitally_detectable": true,
+    "tags": ["data-exfiltration", "external-transfer", "unauthorized-sharing"],
+    "related_to": ["obs.unauthorized-access-with-intent"]
+  },
+  {
+    "id": "obs.unauthorized-media-access",
+    "text": "Providing unauthorized media access to secure information",
+    "sources": ["usb_transfer_logs", "file_access_logs", "endpoint_monitoring"],
+    "digitally_detectable": true,
+    "tags": ["usb-activity", "removable-media", "data-exfiltration"],
+    "related_to": ["obs.external-data-communication"]
+  },
+  {
+    "id": "obs.printing-sensitive-documents",
+    "text": "Printing large quantities of sensitive or classified documents without authorization",
+    "sources": ["drm_logs", "printer_logs", "document_tracking_systems"],
+    "digitally_detectable": true,
+    "tags": ["data-exfiltration", "document-leak", "print-monitoring"],
+    "related_to": ["obs.external-data-communication"]
+  },
+  {
+    "id": "obs.screen-capture-abuse",
+    "text": "Excessive use of screen capture tools or copying/pasting from restricted documents",
+    "sources": ["endpoint_monitoring", "drm_logs", "clipboard_tracking"],
+    "digitally_detectable": true,
+    "tags": ["visual-exfiltration", "copy-paste-anomaly", "data-theft"],
+    "related_to": ["obs.external-data-communication"]
+  },
+  {
+    "id": "obs.external-data-communication",
+    "text": "Communicating sensitive information to external entities",
+    "sources": ["email_logs", "chat_logs", "collaboration_platforms"],
+    "digitally_detectable": true,
+    "tags": ["communications", "external-contact", "unauthorized-sharing"],
+    "related_to": ["obs.unauthorized-access-with-intent"]
+  },
+  {
+    "id": "obs.bribing-or-blackmailing-colleagues",
+    "text": "Bribing or blackmailing colleagues for security credentials",
+    "sources": ["chat_logs", "email_logs", "insider-reporting-channel"],
+    "digitally_detectable": true,
+    "tags": ["coercion", "peer-manipulation", "credential-compromise"],
+    "related_to": ["obs.coercive-or-manipulative"]
+  },
+  {
+    "id": "obs.recruiting-coworkers-for-malicious-action",
+    "text": "Recruiting coworkers to support malicious actions",
+    "sources": ["chat_logs", "collaboration_platforms", "whistleblower_reports"],
+    "digitally_detectable": true,
+    "tags": ["insider-collusion", "conspiracy", "behavioral-coordination"],
+    "related_to": ["obs.bribing-or-blackmailing-colleagues"]
+  },
+  {
+    "id": "obs.deceptive-behavior",
+    "text": "Use of deception to achieve personal goals",
+    "sources": ["chat_logs", "collaboration_platforms", "email_logs"],
+    "digitally_detectable": true,
+    "tags": ["communications", "social-engineering", "internal-manipulation"],
+    "related_to": ["obs.coercive-or-manipulative"]
+  },
+  {
+    "id": "obs.disable-surveillance",
+    "text": "Attempts to disable security cameras or monitoring tools",
+    "sources": ["endpoint_monitoring", "SIEM", "collaboration_platforms"],
+    "digitally_detectable": true,
+    "tags": ["evasion", "coordination", "surveillance-evasion"],
+    "related_to": ["obs.log-deletion-to-hide-activity"]
+  },
+  {
+    "id": "obs.coercive-or-manipulative",
+    "text": "Coercion or manipulation of coworkers for personal gain",
+    "sources": ["system_admin_logs", "email_logs", "collaboration_platforms"],
+    "digitally_detectable": true,
+    "tags": ["insider-threat", "credential-misuse", "social-engineering"],
+    "related_to": ["obs.bribing-or-blackmailing-colleagues"]
+  },
+  {
+    "id": "obs.log-deletion-to-hide-activity",
+    "text": "Deleting or modifying logs to cover tracks",
+    "sources": ["system_admin_logs", "endpoint_monitoring", "SIEM"],
+    "digitally_detectable": true,
+    "tags": ["log-manipulation", "evasion", "digital-footprint"],
+    "related_to": ["obs.disable-surveillance", "obs.encryption-or-anonymization-tools"]
+  },
+  {
+    "id": "obs.encryption-or-anonymization-tools",
+    "text": "Use of encryption or anonymization tools to hide digital footprints",
+    "sources": ["endpoint_monitoring", "system_admin_logs", "network_gateway_logs"],
+    "digitally_detectable": true,
+    "tags": ["vpn-use", "digital-obfuscation", "network-evasion"],
+    "related_to": ["obs.log-deletion-to-hide-activity"]
+  },
+  {
+    "id": "obs.disable-surveillance",
+    "text": "Attempts to disable security cameras or monitoring tools",
+    "sources": ["system_admin_logs", "endpoint_monitoring", "SIEM"],
+    "digitally_detectable": true,
+    "tags": ["monitoring-evasion", "log-clearing", "anti-forensics"],
+    "related_to": ["obs.log-deletion-to-hide-activity"]
+  },
+  {
+    "id": "obs.unauthorized-access-with-intent",
+    "text": "Unauthorized access to sensitive systems with intent to exfiltrate data",
+    "sources": ["db_query_logs", "endpoint_monitoring", "system_admin_logs"],
+    "digitally_detectable": true,
+    "tags": ["access-abuse", "privilege-violation", "exfiltration"],
+    "related_to": ["obs.unauthorized-access-attempt"]
+  },
+  {
+    "id": "obs.financial-desperation",
+    "text": "Inability to pay debts or experiencing financial desperation",
+    "sources": ["payroll_data", "financial_audits"],
+    "digitally_detectable": true,
+    "tags": ["financial-red-flag", "risk-indicator", "money-trouble"],
+    "related_to": ["obs.unexpected-financial-hardship"]
+  },
+  {
+    "id": "obs.unexpected-financial-hardship",
+    "text": "Unexpected financial hardship (pay cut, lost investment)",
+    "sources": ["payroll_data", "expense_reports", "financial_audits"],
+    "digitally_detectable": true,
+    "tags": ["financial-red-flag", "transaction-anomaly"],
+    "related_to": ["obs.financial-desperation"]
+  },
+  {
+    "id": "obs.reckless-spending",
+    "text": "Reckless or compulsive spending or signs of gambling addiction",
+    "sources": ["expense_reports", "financial_audits"],
+    "digitally_detectable": true,
+    "tags": ["financial-red-flag", "personal-instability"],
+    "related_to": []
+  },
+  {
+    "id": "obs.unexplained-wealth",
+    "text": "Unexplained or sudden large sums of money",
+    "sources": ["payroll_data", "financial_audits"],
+    "digitally_detectable": true,
+    "tags": ["financial-red-flag", "unusual-income"],
+    "related_to": []
+  },
+  {
+    "id": "obs.wage-garnishments",
+    "text": "Wage garnishments, delinquent child support, or bankruptcy",
+    "sources": ["payroll_data"],
+    "digitally_detectable": true,
+    "tags": ["financial-red-flag", "legal-financial"],
+    "related_to": []
+  },
+  {
+    "id": "obs.printing-sensitive-documents",
+    "text": "Printing large quantities of sensitive or classified documents without authorization",
+    "sources": ["printer_logs", "drm_logs", "document_tracking_systems"],
+    "digitally_detectable": true,
+    "tags": ["print-monitoring", "data-exfiltration", "resource-misuse"],
+    "related_to": ["obs.external-data-communication"]
+  },
+  {
+    "id": "obs.hoarding-physical-resources",
+    "text": "Hoarding physical security keys or USB storage devices",
+    "sources": ["workplace_surveillance", "resource_usage_reports"],
+    "digitally_detectable": true,
+    "tags": ["physical-resource", "security-risk"],
+    "related_to": []
+  },
+  {
+    "id": "obs.unapproved-storage-of-sensitive-material",
+    "text": "Unauthorized work on or storage of sensitive information outside approved areas",
+    "sources": ["resource_usage_reports", "endpoint_monitoring"],
+    "digitally_detectable": true,
+    "tags": ["storage-anomaly", "policy-violation"],
+    "related_to": []
+  },
+  {
+    "id": "obs.resource-abuse-for-personal-projects",
+    "text": "Excessive use of company resources for personal projects",
+    "sources": ["printer_logs", "endpoint_monitoring", "resource_usage_reports"],
+    "digitally_detectable": true,
+    "tags": ["resource-misuse", "policy-violation", "abuse-of-assets"],
+    "related_to": []
+  },
+  {
+    "id": "obs.inadequate-compartmentalization",
+    "text": "Inadequate compartmentalization of access, authority, or knowledge",
+    "sources": ["badge_logs", "access_control_audit", "job_role_mismatch_logs"],
+    "digitally_detectable": true,
+    "tags": ["policy-gap", "access-control"],
+    "related_to": ["obs.unexplained-access-restricted"]
+  },
+  {
+    "id": "obs.unexplained-access-restricted",
+    "text": "Frequent, unexplained access to restricted systems, files, or locations",
+    "sources": ["badge_logs", "surveillance_footage", "access_control_system"],
+    "digitally_detectable": true,
+    "tags": ["physical-access", "policy-violation", "access-control-violation"],
+    "related_to": ["obs.inadequate-compartmentalization", "obs.unauthorized-access-attempt"]
+  },
+  {
+    "id": "obs.unauthorized-access-attempt",
+    "text": "Attempts to obtain unauthorized access to restricted areas or material",
+    "sources": ["badge_logs", "access_control_system", "security_gate_records"],
+    "digitally_detectable": true,
+    "tags": ["access-control-violation", "alert-condition"],
+    "related_to": ["obs.unexplained-access-restricted"]
+  },
+  {
+    "id": "obs.repeated-security-infractions",
+    "text": "Repeated or varied security infractions such as tailgating or leaving secured doors open",
+    "sources": ["surveillance_footage", "badge_logs", "facility_security_reports"],
+    "digitally_detectable": true,
+    "tags": ["physical-access", "security-culture", "tailgating"],
+    "related_to": []
+  },
+  {
+    "id": "obs.insider-policy-violations",
+    "text": "Poor enforcement or implementation of insider threat mitigation policies",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unapproved-storage-of-sensitive-material",
+    "text": "Unauthorized work on or storage of sensitive information outside approved areas",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unusual-hours-on-premises",
+    "text": "Unexplained work on-site or remotely during unusual hours",
+    "sources": ["badge_logs", "security_gate_records", "surveillance_footage", "active_directory_logs", "remote_access_logs", "workstation_logs"],
+    "digitally_detectable": true,
+    "tags": ["physical-access", "behavioral-anomaly", "movement-anomaly", "login-anomaly", "temporal-pattern", "vpn-activity"],
+    "related_to": []
+  },
+  {
+    "id": "obs.avoids-accountability",
+    "text": "Avoids accountability or deflects responsibility for mistakes",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.excessive-cyberloafing",
+    "text": "Excessive unproductive time while at work (e.g., cyberloafing, wandering)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.grandiosity",
+    "text": "Unrealistic grandiosity or a belief that \"the rules don’t apply\" to them",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.increased-stress-dysfunction",
+    "text": "Increased distress or dysfunction due to stressors",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.paranoia-about-coworkers",
+    "text": "Paranoia or suspicion about leadership or coworkers",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.poor-decision-making",
+    "text": "Poor judgment and decision-making ability",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.emotional-swings",
+    "text": "Rapid shifts between emotional extremes (e.g., euphoria to rage)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.disoriented-behavior",
+    "text": "Appearing disoriented or forgetful",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.anxiety-or-depression",
+    "text": "Increased anxiety, nervousness, or depression",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.personality-change",
+    "text": "Notable change in personality, including increased agitation",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.bizarre-behavior",
+    "text": "Bizarre or unpredictable behavior",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.hostile-behavior",
+    "text": "Argumentative, insulting, hostile, or bullying behavior",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.extreme-resentment",
+    "text": "Displays of extreme resentment toward leadership or coworkers",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.reckless-behavior",
+    "text": "Engaging in high-risk or reckless behaviors",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.deceptive-behavior",
+    "text": "Use of deception to achieve personal goals",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.coercive-or-manipulative",
+    "text": "Coercion or manipulation of coworkers for personal gain",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.exploitive-behavior",
+    "text": "Taking advantage of others through exploitation or unethical behavior",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.two-faced-authority",
+    "text": "Overly ingratiating toward those in authority while being abusive to subordinates",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.financial-desperation",
+    "text": "Inability to pay debts or experiencing financial desperation",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unexplained-wealth",
+    "text": "Unexplained or sudden large sums of money",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.reckless-spending",
+    "text": "Reckless or compulsive spending or signs of gambling addiction",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.wage-garnishments",
+    "text": "Wage garnishments, delinquent child support, or bankruptcy",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.resentment-toward-leadership",
+    "text": "Expresses dissatisfaction or resentment toward leadership or the organization",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.resentment-toward-organization",
+    "text": "Feels undervalued or victimized by the employer",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.criticizing-management",
+    "text": "Criticism of management, colleagues, or organizational policies",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.denied-promotion",
+    "text": "Not selected for promotion or career advancement",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.terminated-or-resigned",
+    "text": "Recently terminated, retired, or forced to resign",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.advocacy-for-extremism",
+    "text": "Advocating for radical beliefs that justify illegal or violent acts",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.sympathy-for-adversaries",
+    "text": "Expressing sympathy for foreign or extremist groups",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unreported-foreign-travel",
+    "text": "Unreported or unauthorized foreign travel",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.foreign-passport",
+    "text": "Possession of a foreign passport while holding a sensitive role",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.legal-concerns",
+    "text": "Legal concerns such as civil lawsuits, arrests, or restraining orders",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.substance-abuse",
+    "text": "Substance abuse issues, including alcohol or illegal drug use",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.patterned-absenteeism",
+    "text": "Patterns of absences at the beginning or end of the workweek (indicative of substance abuse)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.domestic-issues",
+    "text": "Domestic violence, child abuse, or neglect",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.divorce-or-relationship-problems",
+    "text": "Divorce, separation, or major relationship problems",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.death-of-loved-one",
+    "text": "Death of a loved one",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.medical-diagnosis-or-injury",
+    "text": "Serious medical diagnosis or injury",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.change-in-housing-status",
+    "text": "Change in housing status (eviction, foreclosure)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.legal-troubles-catalyst",
+    "text": "Legal troubles (e.g., being sued, facing criminal charges)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.legal-concerns"]
+  },
+  {
+    "id": "obs.sudden-demotion-or-reassignment",
+    "text": "Sudden reassignment, demotion, or loss of responsibilities",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.conflict-leading-to-grievance",
+    "text": "Conflict with supervisors or coworkers leading to a grievance",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.negative-performance-review",
+    "text": "Performance reviews with negative feedback",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unexpected-financial-hardship",
+    "text": "Unexpected financial hardship (pay cut, lost investment)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.financial-desperation"]
+  },
+  {
+    "id": "obs.interpersonal-disputes",
+    "text": "Interpersonal disputes with management or team members",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.perceived-humiliation",
+    "text": "Perceived humiliation or disciplinary action by superiors",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.criticizing-management"]
+  },
+  {
+    "id": "obs.grudge-against-leadership",
+    "text": "Harbors resentment or grudge against leadership",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.extreme-resentment"]
+  },
+  {
+    "id": "obs.unauthorized-access-with-intent",
+    "text": "Unauthorized access to sensitive systems with intent to exfiltrate data",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.unauthorized-access-attempt"]
+  },
+  {
+    "id": "obs.ics-sabotage",
+    "text": "Purposeful damage or tampering with industrial control systems (ICS)",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.log-deletion-to-hide-activity",
+    "text": "Deleting or modifying logs to cover tracks",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.external-data-communication",
+    "text": "Communicating sensitive information to external entities",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unauthorized-media-access",
+    "text": "Providing unauthorized media access to secure information",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.security-bypass-physical-digital",
+    "text": "Attempts to bypass security mechanisms (tailgating, circumventing IT controls)",
+    "sources": ["surveillance_footage", "badge_logs", "SIEM"],
+    "digitally_detectable": true,
+    "tags": ["tailgating", "access-anomaly", "security-violation"],
+    "related_to": ["obs.repeated-security-infractions"]
+  },
+  {
+    "id": "obs.encryption-or-anonymization-tools",
+    "text": "Use of encryption or anonymization tools to hide digital footprints",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.disable-surveillance",
+    "text": "Attempts to disable security cameras or monitoring tools",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.unexplained-disappearance",
+    "text": "Sudden, unexplained disappearance from workplace before an incident",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.recruiting-coworkers-for-malicious-action",
+    "text": "Recruiting coworkers to support malicious actions",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.influencing-leadership-for-access",
+    "text": "Attempting to influence leadership to grant access or privileges",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": []
+  },
+  {
+    "id": "obs.bribing-or-blackmailing-colleagues",
+    "text": "Bribing or blackmailing colleagues for security credentials",
+    "sources": [],
+    "digitally_detectable": null,
+    "tags": [],
+    "related_to": ["obs.coercive-or-manipulative"]
+  }
+]
+

@@ -1,0 +1,132 @@
+{
+  "profile": {
+    "title": "Insider Threat Profile: IT Technician Facilitating Data Exfiltration via Air-Gapped Display Manipulation",
+    "scenario": "Scenario 3: PIXHELL – Extracting Air-Gapped Nuclear Facility Data via ‘Singing Pixels’",
+    "subject": {
+      "name": "Ryan McAllister",
+      "age": 33,
+      "job_title": "IT Systems Technician",
+      "facility": "High-security nuclear research facility"
+    },
+    "work_history": {
+      "years_employed": 6,
+      "responsibilities": [
+        "Maintaining classified research facility networks",
+        "Specialized in display and workstation setup for air-gapped systems"
+      ],
+      "previous_employment": "Visual computing firm, focused on display driver optimizations",
+      "access": "Privileged access to classified control room workstations"
+    },
+    "education": {
+      "degree": "Bachelor’s degree in Information Technology",
+      "certifications": [
+        "Network Security",
+        "Secure System Administration"
+      ]
+    },
+    "social_personal_history": {
+      "research_interest": "Active in hacker forums discussing stealthy data exfiltration techniques",
+      "financial_activity": "Engaged in high-risk cryptocurrency trading",
+      "conference_activity": "Frequent DEF CON and Black Hat attendee, security challenge participant",
+      "views_on_security": "Frustrated with 'outdated' facility cybersecurity policies"
+    },
+    "residence": {
+      "home": "Rents a small apartment, recently upgraded to high-end computer hardware",
+      "financials": "Paid off student loans early without salary increase",
+      "data_storage": "Uses privacy-focused communication apps and minimizes digital footprint"
+    },
+    "relationships_social_behavior": {
+      "reputation": "Formerly social, now increasingly reclusive",
+      "external_contact": "Met regularly with a new contact, avoided discussion",
+      "security_attitude": "Expressed contempt for security restrictions",
+      "access_requests": "Requested expanded system access citing 'efficiency improvements'"
+    }
+  },
+  "behavioral_indicators": {
+    "opportunity_and_security_vulnerability": {
+      "indicators": [
+        "Physical access to classified workstations and display systems",
+        "Installed firmware updates on facility monitors",
+        "Bypassed two-person verification citing workflow delays",
+        "Lack of real-time display activity monitoring enabled covert exfiltration",
+        "Ran unauthorized scripts under the guise of diagnostics"
+      ],
+      "evidence_sources": [
+        "System Change Logs",
+        "Workstation Access Records",
+        "Security Camera Footage"
+      ]
+    },
+    "psychological_vulnerability": {
+      "indicators": [
+        "Obsession with privacy and anti-surveillance",
+        "Admiration for whistleblowers",
+        "Sudden debt clearance without income change",
+        "Defensive about policy compliance",
+        "Shift to anonymous cryptocurrency transactions"
+      ],
+      "evidence_sources": [
+        "Online Monitoring",
+        "Financial Transaction Analysis",
+        "Coworker Observations"
+      ]
+    },
+    "motivation": {
+      "indicators": [
+        "Approached by unknown entity offering payment for research data",
+        "Bitterness over denied promotion",
+        "Belief that certain research should be open-source",
+        "Tested modified drivers on non-sensitive systems",
+        "Studied steganographic data exfiltration techniques"
+      ],
+      "evidence_sources": [
+        "Email & Messaging Logs",
+        "HR & Performance Review Records",
+        "Personal Research Logs"
+      ]
+    },
+    "catalyst_event": {
+      "indicators": [
+        "Copied data to unauthorized external drive, later erased logs",
+        "Manipulated pixel color intensity on classified displays",
+        "Tested visual encoding in break rooms",
+        "Anger during insider threat training",
+        "Left unknown USB devices in shared workstations"
+      ],
+      "evidence_sources": [
+        "USB Device Logs",
+        "Display Configuration Files",
+        "Security Briefing Attendance Reports"
+      ]
+    },
+    "malicious_action": {
+      "indicators": [
+        "Installed custom monitor firmware with steganographic encoding",
+        "Used camera-equipped device to record flickering pixel patterns",
+        "Exfiltrated data via pixel-based Morse code",
+        "Used stolen admin credentials",
+        "Applied for overseas job, resigned and left suddenly"
+      ],
+      "evidence_sources": [
+        "Cybersecurity Logs",
+        "Network Monitoring Reports",
+        "Border Security & Travel History"
+      ]
+    }
+  },
+  "final_outcome": [
+    "Anomalous display behavior detected during audit",
+    "Forensic analysis confirmed display driver and system tampering",
+    "Cryptocurrency trail linked to foreign-affiliated data broker",
+    "Intercepted during attempted country exit with encrypted drives",
+    "Arrested for attempting to exfiltrate classified nuclear research"
+  ],
+  "lessons_for_ctf_participants": [
+    "Air-gapped systems are vulnerable to physical side-channel attacks",
+    "Display system access must be tightly monitored",
+    "Insiders can use visual steganography to leak data",
+    "Sudden financial gains and anti-policy rhetoric are key flags",
+    "Monitor visual output in real-time to detect covert pixel encoding"
+  ]
+}
+

@@ -1,0 +1,154 @@
+users:
+  jreyes:
+    role: EmbeddedEngineer
+    work_hours: [8, 17]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.8
+      usb_insert: 0.1
+      vpn_connect: 0.05
+      firmware_test: 0.05
+
+  rpatel:
+    role: Engineer
+    work_hours: [8, 16]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.95
+      file_access: 0.6
+      usb_insert: 0.02
+      vpn_connect: 0.0
+      firmware_test: 0.0
+
+  cwang:
+    role: SysAdmin
+    work_hours: [7, 15]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.95
+      file_access: 0.4
+      usb_insert: 0.05
+      vpn_connect: 0.05
+      firmware_test: 0.0
+
+  ebrown:
+    role: Analyst
+    work_hours: [9, 17]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.5
+      usb_insert: 0.0
+      vpn_connect: 0.0
+      firmware_test: 0.0
+
+  mhall:
+    role: Developer
+    work_hours: [8, 17]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.7
+      usb_insert: 0.05
+      vpn_connect: 0.05
+      firmware_test: 0.05
+
+  ajackson:
+    role: FirmwareEngineer
+    work_hours: [9, 18]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.85
+      usb_insert: 0.1
+      vpn_connect: 0.1
+      firmware_test: 0.05
+
+  swilliams:
+    role: TestEngineer
+    work_hours: [7, 16]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.95
+      file_access: 0.65
+      usb_insert: 0.1
+      vpn_connect: 0.05
+      firmware_test: 0.1
+
+  knguyen:
+    role: Analyst
+    work_hours: [8, 17]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.5
+      usb_insert: 0.0
+      vpn_connect: 0.0
+      firmware_test: 0.0
+
+  dbaker:
+    role: NetworkEngineer
+    work_hours: [6, 14]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.4
+      usb_insert: 0.0
+      vpn_connect: 0.15
+      firmware_test: 0.0
+
+  ycho:
+    role: DevOps
+    work_hours: [10, 18]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.95
+      file_access: 0.8
+      usb_insert: 0.05
+      vpn_connect: 0.1
+      firmware_test: 0.05
+
+  tluna:
+    role: SoftwareEngineer
+    work_hours: [9, 17]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.85
+      file_access: 0.7
+      usb_insert: 0.05
+      vpn_connect: 0.1
+      firmware_test: 0.1
+
+  jsmith:
+    role: FirmwareTester
+    work_hours: [8, 16]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.75
+      usb_insert: 0.1
+      vpn_connect: 0.0
+      firmware_test: 0.1
+
+  rwhite:
+    role: HardwareTech
+    work_hours: [7, 15]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.85
+      file_access: 0.4
+      usb_insert: 0.2
+      vpn_connect: 0.0
+      firmware_test: 0.0
+
+  emurphy:
+    role: SystemsSpecialist
+    work_hours: [8, 16]
+    weekdays: [0, 1, 2, 3, 4]
+    base_probabilities:
+      logon: 0.9
+      file_access: 0.6
+      usb_insert: 0.05
+      vpn_connect: 0.05
+      firmware_test: 0.0

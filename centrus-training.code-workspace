@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Test_Folder"
+		},
+		{
+			"path": "../CTI_Training"
+		}
+	],
+	"settings": {}
+}

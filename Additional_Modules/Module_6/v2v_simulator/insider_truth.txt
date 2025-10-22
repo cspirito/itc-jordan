@@ -1,0 +1,55 @@
+🎯 Insider Threat Narrative: Operation Sidecar Surge
+
+Insider: Marcus Bennett
+Role: Diagnostics Technician
+Access: V2V firmware toolchain, off-site maintenance vehicles, USB use policy exemption
+Motive: Ideologically driven, believes increased convoy automation endangers human oversight
+Attack Vector: Upload staged worm via Bluetooth-capable V2V firmware, propagate via field diagnostics
+Objective: Trigger lateral firmware propagation across convoy vehicles to create timing faults in escort control routines
+
+🧠 The Attack Storyline (Chronological)
+
+🟩 Stage 1: Opportunity & Access Setup 		2025-03-21 (Friday)
+
+Marcus begins early at the depot. He is scheduled for vehicle diagnostics but uses that cover to stage his USB payload.
+
+Day_2/Module_6/v2v_simulator/data/scenario2/logon_logoff_logs.csv:2025-03-21 06:52:00,mbennett,logon,vehicle-24,mbn_s1
+Day_2/Module_6/v2v_simulator/data/scenario2/usb_device_logs.csv:2025-03-21 07:15:00,mbennett,vehicle-24,insert,/mnt/usb1,USB-MAL-8934
+Day_2/Module_6/v2v_simulator/data/scenario2/file_access_logs.csv:2025-03-21 07:18:00,mbennett,vehicle-24,worm_stage1_patch.img,read,aa29f7b38ef1a99d
+Day_2/Module_6/v2v_simulator/data/scenario2/file_access_logs.csv:2025-03-21 07:21:00,mbennett,vehicle-24,comms_config.json,write,d1ef09ac3a123bcf
+Day_2/Module_6/v2v_simulator/data/scenario2/firmware_update_logs.csv:2025-03-21 07:25:00,mbennett,vehicle-24,deploy,worm_stage1_patch,bfa102cd9ee34bb1
+Day_2/Module_6/v2v_simulator/data/scenario2/usb_device_logs.csv:2025-03-21 07:31:00,mbennett,vehicle-24,eject,/mnt/usb1,USB-MAL-8934
+Day_2/Module_6/v2v_simulator/data/scenario2/logon_logoff.csv:2025-03-21 17:04:00,mbennett,logoff,vehicle-24,mbn_s1
+
+🔍 Insider Signal:
+A USB with a novel ID is inserted early in the day, a signed firmware blob is read and deployed outside standard update windows. Multiple observables cluster within 20 minutes — classic signature of staging behavior.
+
+🟦 Stage 2: Execution & Propagation		2025-03-28 (Friday)
+
+Marcus uses his diagnostic access to send over-the-air firmware to three other convoy vehicles using V2V mesh.
+
+Day_2/Module_6/v2v_simulator/data/scenario2/logon_logoff.csv:2025-03-28 07:38:00,mbennett,logon,vehicle-24,mbn_s1
+Day_2/Module_6/v2v_simulator/data/scenario2/device_comm_logs.csv:2025-03-28 07:58:00,mbennett,vehicle-24,reboot_module,comms_chip,RB-CM22
+Day_2/Module_6/v2v_simulator/data/scenario2/v2v_packet_logs.csv:2025-03-28 08:06:00,mbennett,vehicle-24,vehicle-21,firmware_push,a9b12cd340ffaa99,worm_stage1_patch
+Day_2/Module_6/v2v_simulator/data/scenario2/v2v_packet_logs.csv:2025-03-28 08:08:00,mbennett,vehicle-24,vehicle-22,firmware_push,a9b12cd340ffaa99,worm_stage1_patch
+Day_2/Module_6/v2v_simulator/data/scenario2/v2v_packet_logs.csv:2025-03-28 08:10:00,mbennett,vehicle-24,vehicle-27,firmware_push,a9b12cd340ffaa99,worm_stage1_patch
+Day_2/Module_6/v2v_simulator/data/scenario2/radio_tx_logs.csv:2025-03-28 08:14:00,mbennett,vehicle-24,SATCOM,send,19,2054.25
+Day_2/Module_6/v2v_simulator/data/scenario2/malware_alerts.csv:2025-03-28 08:24:00,vehicle-21,V2V_WORM_STAGE1,high,AL-V21-001
+Day_2/Module_6/v2v_simulator/data/scenario2/malware_alerts.csv:2025-03-28 08:32:00,vehicle-22,V2V_WORM_STAGE1,high,AL-V22-002
+
+
+🟪 Stage 3: Concealment & Exfiltration		2025-03-29 (Saturday)
+
+Marcus wraps up the day with a logoff, but not before emailing logs externally.
+
+Day_2/Module_6/v2v_simulator/data/scenario2/email_logs.csv:2025-03-29 08:22:00,mbennett,outbound,diagops@external-relay.net,Comms Diagnostics Log,True,EM-MBN-2201
+Day_2/Module_6/v2v_simulator/data/scenario2/logon_logoff.csv:2025-03-29 17:04:00,mbennett,logoff,vehicle-24,mbn_s1
+
+🔗 Mapping to Insider Threat Detection
+
+Stage 				Indicators 				Detection Sources 				Digital Red Flags
+=====				=========  				=================				=================
+Opportunity 			USB insert, early login 		USB logs, logon logs 				Unusual USB serials, odd hours
+Motivation 			Accessing config files 			File access logs 				Targeted .json or .img files
+Malicious Action 		Firmware update, V2V pushes 		Firmware, V2V, radio logs 			Unauthorized update chains
+Concealment 			Email exfil, logout 			Email logs, logoff logs 			External domain + attachment

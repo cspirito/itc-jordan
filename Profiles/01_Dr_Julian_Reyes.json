@@ -1,0 +1,133 @@
+{
+  "profile": {
+    "title": "Insider Threat Profile: Embedded Systems Engineer Exploiting BLE Backdoor in Radiation Sensor Firmware",
+    "scenario": "Scenario: BLE Exploit in Sensor Firmware – Insider Disclosure of Undocumented Communication Protocols",
+    "subject": {
+      "name": "Dr. Julian Reyes",
+      "age": 50,
+      "job_title": "Embedded Systems Engineer",
+      "facility": "High-security nuclear material detection laboratory"
+    },
+    "work_history": {
+      "years_employed": 17,
+      "responsibilities": [
+        "Specializing in firmware development for radiation sensors",
+        "Developed proprietary BLE protocols for field-deployed detection systems"
+      ],
+      "previous_employment": "Defense contractor in secure communications",
+      "access": "Privileged access to sensor firmware source code and update mechanisms"
+    },
+    "education": {
+      "degree": "Ph.D. in Electrical Engineering",
+      "certifications": [
+        "Secure Hardware Development",
+        "Embedded System Security"
+      ]
+    },
+    "social_personal_history": {
+      "advocacy": "Proponent of open-source security and transparency in industry",
+      "conflict": "Repeated clashes with leadership over ignored vulnerabilities",
+      "external_activity": "Shared research findings at hacker conferences",
+      "incident": "Major fallout after concerns over BLE vulnerabilities were dismissed"
+    },
+    "residence": {
+      "home": "Lives alone in a modest apartment",
+      "financials": "Received unexplained financial windfalls despite no salary change",
+      "travel": "Visited foreign nation known for state-sponsored cyber ops under 'research' pretext",
+      "obfuscation": "Uses anonymized digital payment platforms"
+    },
+    "relationships_social_behavior": {
+      "reputation": "From well-liked to reclusive and obsessed with industry failures",
+      "external_contact": "Connected with anonymous cyber researchers online",
+      "ideology": "Resented U.S. nuclear security policies, labeled them restrictive",
+      "secrecy": "Deleted social media and refused to discuss work openly"
+    }
+  },
+  "behavioral_indicators": {
+    "opportunity_and_security_vulnerability": {
+      "indicators": [
+        "Accessed proprietary firmware and BLE protocol source code",
+        "Identified undocumented BLE commands but didn't report them",
+        "Worked offsite with little oversight, no peer review",
+        "Used personal devices to test firmware",
+        "No mandatory third-party audits of code prior to deployment"
+      ],
+      "evidence_sources": [
+        "Firmware Update Logs",
+        "Source Code Review Reports",
+        "Access Logs"
+      ]
+    },
+    "psychological_vulnerability": {
+      "indicators": [
+        "Resentment toward leadership for ignoring security flaws",
+        "Anger over rejection of security-focused research paper",
+        "Admiration for foreign cybersecurity models",
+        "Unexplained financial improvements despite no salary change",
+        "Use of encrypted email/chat, refusal to discuss work openly"
+      ],
+      "evidence_sources": [
+        "HR & Disciplinary Records",
+        "Financial Tracking",
+        "Employee Monitoring Reports"
+      ]
+    },
+    "motivation": {
+      "indicators": [
+        "Contacted by anonymous entity offering payment for security research",
+        "Anger over facility's refusal to implement recommendations",
+        "Deleted technical files under pretense of 'backups'",
+        "Remotely tested undocumented BLE commands",
+        "Traveled to meet cybersecurity black market figures"
+      ],
+      "evidence_sources": [
+        "Travel Logs",
+        "Deleted File Recovery Logs",
+        "Cyber Threat Intelligence Feeds"
+      ]
+    },
+    "catalyst_event": {
+      "indicators": [
+        "Emailed encrypted technical specs to unknown party",
+        "Denied a patent due to classified concerns",
+        "Ignored warnings from junior staff about an unpatched vulnerability",
+        "Obfuscated firmware code prior to review",
+        "Stopped attending security briefings"
+      ],
+      "evidence_sources": [
+        "Patent Office Filings",
+        "Firmware Analysis Reports",
+        "Security Training Attendance Logs"
+      ]
+    },
+    "malicious_action": {
+      "indicators": [
+        "Deployed firmware containing BLE exploit just before resigning",
+        "Published redacted version of the exploit publicly",
+        "Used VPN to connect with known cybercriminal entities",
+        "Refused security exit interview",
+        "Traveled abroad with personal storage devices post-resignation"
+      ],
+      "evidence_sources": [
+        "Network Traffic Analysis",
+        "Firmware Update Deployment Logs",
+        "Border Security & Travel History"
+      ]
+    }
+  },
+  "final_outcome": [
+    "Intercepted by border security attempting to flee with sensitive firmware",
+    "Audit confirmed BLE backdoor was deployed in production firmware",
+    "Intelligence traced exploit circulation to Julian's online activity",
+    "Arrested for unauthorized disclosure of classified vulnerabilities",
+    "Emergency recall of radiation sensors delayed nuclear detection operations"
+  ],
+  "lessons_for_ctf_participants": [
+    "Undocumented firmware features must be disclosed and reviewed",
+    "Disgruntled technical experts with ideological motives pose high insider risk",
+    "Anonymized payments and encrypted comms signal possible compromise",
+    "Exit procedures must include firmware/code audit for privileged developers",
+    "Independent third-party firmware reviews are essential in high-security systems"
+  ]
+}
+

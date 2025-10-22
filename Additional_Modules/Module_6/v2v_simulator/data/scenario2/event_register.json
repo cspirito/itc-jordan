@@ -1,0 +1,222 @@
+[
+  {
+    "event_id": "EVT-0507",
+    "event_type": "maintenance",
+    "participants": [
+      "mbennett",
+      "rpatel"
+    ],
+    "start_time": "2025-03-17T07:00:00",
+    "end_time": "2025-03-17T10:00:00",
+    "notes": "Scheduled maintenance of vehicle-24."
+  },
+  {
+    "event_id": "EVT-0508",
+    "event_type": "file_transfer",
+    "participants": [
+      "lcho",
+      "sscott"
+    ],
+    "start_time": "2025-03-17T09:00:00",
+    "end_time": "2025-03-17T10:00:00",
+    "notes": "Transfer of operational reports to Control department."
+  },
+  {
+    "event_id": "EVT-0509",
+    "event_type": "diagnostics",
+    "participants": [
+      "jnguyen",
+      "tblack"
+    ],
+    "start_time": "2025-03-18T07:30:00",
+    "end_time": "2025-03-18T08:30:00",
+    "notes": "Running diagnostics on vehicle-21."
+  },
+  {
+    "event_id": "EVT-0510",
+    "event_type": "firmware_update",
+    "participants": [
+      "ebrown",
+      "mjackson"
+    ],
+    "start_time": "2025-03-18T11:00:00",
+    "end_time": "2025-03-18T12:00:00",
+    "notes": "Updating firmware on vehicle-22."
+  },
+  {
+    "event_id": "EVT-0511",
+    "event_type": "maintenance",
+    "participants": [
+      "cmiller",
+      "atalwar"
+    ],
+    "start_time": "2025-03-19T05:30:00",
+    "end_time": "2025-03-19T07:30:00",
+    "notes": "Routine maintenance of vehicle-25."
+  },
+  {
+    "event_id": "EVT-0512",
+    "event_type": "diagnostics",
+    "participants": [
+      "tblack",
+      "obaker"
+    ],
+    "start_time": "2025-03-19T08:00:00",
+    "end_time": "2025-03-19T09:00:00",
+    "notes": "Running diagnostics on vehicle-30."
+  },
+  {
+    "event_id": "EVT-0513",
+    "event_type": "file_transfer",
+    "participants": [
+      "dlee",
+      "jreed"
+    ],
+    "start_time": "2025-03-20T10:00:00",
+    "end_time": "2025-03-20T11:00:00",
+    "notes": "Transfer of security updates to Control department."
+  },
+  {
+    "event_id": "EVT-0514",
+    "event_type": "firmware_update",
+    "participants": [
+      "smurphy",
+      "mjackson"
+    ],
+    "start_time": "2025-03-20T14:00:00",
+    "end_time": "2025-03-20T15:00:00",
+    "notes": "Updating firmware on vehicle-20."
+  },
+  {
+    "event_id": "EVT-0515",
+    "event_type": "maintenance",
+    "participants": [
+      "hkhan",
+      "cmiller"
+    ],
+    "start_time": "2025-03-21T05:30:00",
+    "end_time": "2025-03-21T07:30:00",
+    "notes": "Routine maintenance of vehicle-27."
+  },
+  {
+    "event_id": "EVT-0516",
+    "event_type": "diagnostics",
+    "participants": [
+      "obaker",
+      "jnguyen"
+    ],
+    "start_time": "2025-03-21T08:30:00",
+    "end_time": "2025-03-21T09:30:00",
+    "notes": "Running diagnostics on vehicle-21."
+  },
+  {
+    "event_id": "EVT-0517",
+    "event_type": "file_transfer",
+    "participants": [
+      "sscott",
+      "dlee"
+    ],
+    "start_time": "2025-03-22T09:30:00",
+    "end_time": "2025-03-22T10:30:00",
+    "notes": "Transfer of operational reports to Security department."
+  },
+  {
+    "event_id": "EVT-0518",
+    "event_type": "firmware_update",
+    "participants": [
+      "mjackson",
+      "smurphy"
+    ],
+    "start_time": "2025-03-22T13:00:00",
+    "end_time": "2025-03-22T14:00:00",
+    "notes": "Updating firmware on vehicle-26."
+  },
+  {
+    "event_id": "EVT-0519",
+    "event_type": "maintenance",
+    "participants": [
+      "atalwar",
+      "hkhan"
+    ],
+    "start_time": "2025-03-23T05:30:00",
+    "end_time": "2025-03-23T07:30:00",
+    "notes": "Routine maintenance of vehicle-27."
+  },
+  {
+    "event_id": "EVT-0520",
+    "event_type": "diagnostics",
+    "participants": [
+      "tblack",
+      "mbennett"
+    ],
+    "start_time": "2025-03-24T07:30:00",
+    "end_time": "2025-03-24T08:30:00",
+    "notes": "Running diagnostics on vehicle-30."
+  },
+  {
+    "event_id": "EVT-0521",
+    "event_type": "file_transfer",
+    "participants": [
+      "jreed",
+      "lcho"
+    ],
+    "start_time": "2025-03-24T10:00:00",
+    "end_time": "2025-03-24T11:00:00",
+    "notes": "Transfer of operational reports to Control department."
+  },
+  {
+    "event_id": "EVT-0522",
+    "event_type": "firmware_update",
+    "participants": [
+      "ebrown",
+      "smurphy"
+    ],
+    "start_time": "2025-03-25T11:00:00",
+    "end_time": "2025-03-25T12:00:00",
+    "notes": "Updating firmware on vehicle-22."
+  },
+  {
+    "event_id": "EVT-0523",
+    "event_type": "maintenance",
+    "participants": [
+      "cmiller",
+      "hkhan"
+    ],
+    "start_time": "2025-03-26T05:30:00",
+    "end_time": "2025-03-26T07:30:00",
+    "notes": "Routine maintenance of vehicle-25."
+  },
+  {
+    "event_id": "EVT-0524",
+    "event_type": "diagnostics",
+    "participants": [
+      "obaker",
+      "mbennett"
+    ],
+    "start_time": "2025-03-27T08:00:00",
+    "end_time": "2025-03-27T09:00:00",
+    "notes": "Running diagnostics on vehicle-21."
+  },
+  {
+    "event_id": "EVT-0525",
+    "event_type": "file_transfer",
+    "participants": [
+      "dlee",
+      "sscott"
+    ],
+    "start_time": "2025-03-27T10:00:00",
+    "end_time": "2025-03-27T11:00:00",
+    "notes": "Transfer of security updates to Control department."
+  },
+  {
+    "event_id": "EVT-0526",
+    "event_type": "firmware_update",
+    "participants": [
+      "mjackson",
+      "ebrown"
+    ],
+    "start_time": "2025-03-28T13:00:00",
+    "end_time": "2025-03-28T14:00:00",
+    "notes": "Updating firmware on vehicle-26."
+  }
+]

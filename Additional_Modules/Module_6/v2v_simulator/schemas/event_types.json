@@ -1,0 +1,26 @@
+[
+  {
+    "event_type": "comms_diagnostics_failure",
+    "description": "Field diagnostic team investigates intermittent V2V communication failures.",
+    "log_types": ["logon_logoff", "device_comm", "radio_tx", "email"],
+    "max_participants": 3
+  },
+  {
+    "event_type": "firmware_patch_validation",
+    "description": "Convoy technicians validate new firmware on select vehicles.",
+    "log_types": ["logon_logoff", "file_access", "firmware_update", "usb_device"],
+    "max_participants": 2
+  },
+  {
+    "event_type": "malware_detection_drill",
+    "description": "Simulated malware incident response based on IDS alerts in vehicle network.",
+    "log_types": ["logon_logoff", "malware_alert", "device_comm", "email"],
+    "max_participants": 3
+  },
+  {
+    "event_type": "vpn_file_review_and_dispatch",
+    "description": "Engineer connects via VPN to retrieve and review classified files.",
+    "log_types": ["vpn", "file_access", "email"],
+    "max_participants": 1
+  }
+]

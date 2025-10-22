@@ -1,0 +1,137 @@
+[
+  {
+    "username": "mbennett",
+    "full_name": "Marcus Bennett",
+    "role": "Technician",
+    "department": "Diagnostics",
+    "device_id": "vehicle-24",
+    "shift_start_hour": 7,
+    "shift_end_hour": 17
+  },
+  {
+    "username": "rpatel",
+    "full_name": "Ryan Patel",
+    "role": "Engineer",
+    "department": "Transport",
+    "device_id": "vehicle-20",
+    "shift_start_hour": 6,
+    "shift_end_hour": 14
+  },
+  {
+    "username": "lcho",
+    "full_name": "Lina Cho",
+    "role": "Communications Officer",
+    "department": "Control",
+    "device_id": "vehicle-29",
+    "shift_start_hour": 8,
+    "shift_end_hour": 18
+  },
+  {
+    "username": "ebrown",
+    "full_name": "Ethan Brown",
+    "role": "Technician",
+    "department": "Ops",
+    "device_id": "vehicle-22",
+    "shift_start_hour": 6,
+    "shift_end_hour": 16
+  },
+  {
+    "username": "cmiller",
+    "full_name": "Claire Miller",
+    "role": "Driver",
+    "department": "Transport",
+    "device_id": "vehicle-25",
+    "shift_start_hour": 5,
+    "shift_end_hour": 13
+  },
+  {
+    "username": "sscott",
+    "full_name": "Samuel Scott",
+    "role": "Commander",
+    "department": "Control",
+    "device_id": "vehicle-28",
+    "shift_start_hour": 9,
+    "shift_end_hour": 19
+  },
+  {
+    "username": "jnguyen",
+    "full_name": "Jade Nguyen",
+    "role": "Engineer",
+    "department": "Diagnostics",
+    "device_id": "vehicle-21",
+    "shift_start_hour": 7,
+    "shift_end_hour": 15
+  },
+  {
+    "username": "mjackson",
+    "full_name": "Maya Jackson",
+    "role": "Technician",
+    "department": "Ops",
+    "device_id": "vehicle-26",
+    "shift_start_hour": 6,
+    "shift_end_hour": 14
+  },
+  {
+    "username": "dlee",
+    "full_name": "Daniel Lee",
+    "role": "Communications Officer",
+    "department": "Security",
+    "device_id": "vehicle-23",
+    "shift_start_hour": 10,
+    "shift_end_hour": 20
+  },
+  {
+    "username": "atalwar",
+    "full_name": "Anika Talwar",
+    "role": "Driver",
+    "department": "Transport",
+    "device_id": "vehicle-27",
+    "shift_start_hour": 5,
+    "shift_end_hour": 13
+  },
+  {
+    "username": "tblack",
+    "full_name": "Tyler Black",
+    "role": "Engineer",
+    "department": "Diagnostics",
+    "device_id": "vehicle-30",
+    "shift_start_hour": 7,
+    "shift_end_hour": 15
+  },
+  {
+    "username": "smurphy",
+    "full_name": "Sophia Murphy",
+    "role": "Technician",
+    "department": "Ops",
+    "device_id": "vehicle-20",
+    "shift_start_hour": 8,
+    "shift_end_hour": 16
+  },
+  {
+    "username": "jreed",
+    "full_name": "Jonathan Reed",
+    "role": "Commander",
+    "department": "Control",
+    "device_id": "vehicle-26",
+    "shift_start_hour": 9,
+    "shift_end_hour": 18
+  },
+  {
+    "username": "obaker",
+    "full_name": "Olivia Baker",
+    "role": "Engineer",
+    "department": "Diagnostics",
+    "device_id": "vehicle-21",
+    "shift_start_hour": 6,
+    "shift_end_hour": 14
+  },
+  {
+    "username": "hkhan",
+    "full_name": "Hassan Khan",
+    "role": "Driver",
+    "department": "Transport",
+    "device_id": "vehicle-27",
+    "shift_start_hour": 5,
+    "shift_end_hour": 13
+  }
+]

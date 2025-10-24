@@ -30,11 +30,11 @@ This course blends behavioral science, system observability, cyber threat intell
 
 ### 📅 Day 1 – Foundation & Behavioral Monitoring (Sunday & Monday Morning)
 
-**Session 1: Sunday, Oct 26, 1-4 PM**
+**Session 1: Sunday, Oct 26, 11 AM - 2 PM**
 1. **Module 01** – *Course Introduction*
    Tool orientation (Jupyter, Python, GitHub Copilot), course structure, AI-assisted coding
 
-**Session 2: Monday, Oct 27, 8-11 AM**
+**Session 2: Monday, Oct 27, 9-11:45 AM**
 2. **Module 02** – *Aberrant Behaviors and Continuous Monitoring*
    Screening logic, false positives, cost-aware thresholding, risk score calculations
 
@@ -42,11 +42,11 @@ This course blends behavioral science, system observability, cyber threat intell
 
 ### 📅 Day 2 – Threat Analysis & Human Factors (Monday Afternoon & Tuesday Morning)
 
-**Session 3: Monday, Oct 27, 1-4 PM**
+**Session 3: Monday, Oct 27, 12:15-3:00 PM**
 3. **Module 03** – *Insider Threat Exploration*
    Logon session analysis, multi-domain logs, anomaly detection using matplotlib
 
-**Session 4: Tuesday, Oct 28, 8-11 AM**
+**Session 4: Tuesday, Oct 28, 9-12 AM**
 4. **Module 04** – *Applying Human Reliability Programs*
    Psychometric clustering, observable mapping, report generation
 

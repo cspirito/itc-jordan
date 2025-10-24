@@ -15,7 +15,7 @@ This intensive 4-session course covers the foundational concepts of insider thre
 ## Session Schedule
 
 ### **Session 1: Sunday, October 26, 2025**
-**Time:** 1:00 PM - 4:00 PM (3 hours)
+**Time:** 11:00 AM - 2:00 PM (3 hours)
 **Module:** 01 - Course Introduction
 
 **Topics Covered:**
@@ -39,7 +39,7 @@ This intensive 4-session course covers the foundational concepts of insider thre
 ---
 
 ### **Session 2: Monday, October 27, 2025 (Morning)**
-**Time:** 8:00 AM - 11:00 AM (3 hours)
+**Time:** 9:00 AM - 11:45 AM (2.75 hours)
 **Module:** 02 - Aberrant Behaviors and Continuous Monitoring
 
 **Topics Covered:**
@@ -61,7 +61,7 @@ This intensive 4-session course covers the foundational concepts of insider thre
 ---
 
 ### **Session 3: Monday, October 27, 2025 (Afternoon)**
-**Time:** 1:00 PM - 4:00 PM (3 hours)
+**Time:** 12:15 PM - 3:00 PM (2.75 hours)
 **Module:** 03 - Insider Threat Exploration
 
 **Topics Covered:**
@@ -84,7 +84,7 @@ This intensive 4-session course covers the foundational concepts of insider thre
 ---
 
 ### **Session 4: Tuesday, October 28, 2025 (Morning)**
-**Time:** 8:00 AM - 11:00 AM (3 hours)
+**Time:** 9:00 AM - 12:00 PM (3 hours)
 **Module:** 04 - Applying Human Reliability Programs
 
 **Topics Covered:**
@@ -111,10 +111,10 @@ This intensive 4-session course covers the foundational concepts of insider thre
 
 | Day | Date | Time | Module | Topic |
 |-----|------|------|--------|-------|
-| **Sunday** | Oct 26 | 1:00 PM - 4:00 PM | Module 01 | Course Introduction |
-| **Monday** | Oct 27 | 8:00 AM - 11:00 AM | Module 02 | Aberrant Behaviors & Monitoring |
-| **Monday** | Oct 27 | 1:00 PM - 4:00 PM | Module 03 | Insider Threat Exploration |
-| **Tuesday** | Oct 28 | 8:00 AM - 11:00 AM | Module 04 | Human Reliability Programs |
+| **Sunday** | Oct 26 | 11:00 AM - 2:00 PM | Module 01 | Course Introduction |
+| **Monday** | Oct 27 | 9:00 AM - 11:45 AM | Module 02 | Aberrant Behaviors & Monitoring |
+| **Monday** | Oct 27 | 12:15 PM - 3:00 PM | Module 03 | Insider Threat Exploration |
+| **Tuesday** | Oct 28 | 9:00 AM - 12:00 PM | Module 04 | Human Reliability Programs |
 
 ---
 
